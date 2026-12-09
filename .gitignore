@@ -1,0 +1,12 @@
+*.py
+*.pyw
+*.pyc
+__pycache__/
+.venv/
+build/
+dist/
+.env
+*.pem
+*.key
+*.p12
+*.pfx
