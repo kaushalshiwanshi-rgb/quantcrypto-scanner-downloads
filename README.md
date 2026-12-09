@@ -4,7 +4,7 @@
 
 [![Latest release](https://img.shields.io/github/v/release/kaushalshiwanshi-rgb/quantcrypto-scanner-downloads?label=latest%20release)](https://github.com/kaushalshiwanshi-rgb/quantcrypto-scanner-downloads/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)](https://github.com/kaushalshiwanshi-rgb/quantcrypto-scanner-downloads/releases/latest)
-[![License](https://img.shields.io/badge/license-not%20specified-lightgrey)](#license)
+[![License](https://img.shields.io/badge/license-proprietary-red)](./LICENSE)
 
 QuantCrypto Scanner helps security practitioners inspect software for cryptography-related indicators and build an inventory for further assessment. It is distributed as a Windows x64 executable; Python source code and build automation are maintained separately in a private repository.
 
@@ -65,6 +65,10 @@ Releases are versioned and published from the project's build workflow. Review t
 
 Please use the [GitHub Issues page](https://github.com/kaushalshiwanshi-rgb/quantcrypto-scanner-downloads/issues) to report a reproducible packaging or documentation problem. Do not include secrets, private source code, or sensitive assessment data in an issue.
 
-## License
+## License and commercial permission
 
-No open-source license is currently specified in this repository. Unless and until a license is added, do not assume that the software is licensed for redistribution, modification, or commercial use.
+QuantCrypto Scanner is proprietary software and is **not open source**. The [LICENSE](./LICENSE) file describes the limited personal, non-commercial evaluation permission and restrictions.
+
+**Commercial use requires prior explicit written approval in digital form from the project owner.** A request or informal discussion is not approval. Redistribution, modification, and sublicensing are also restricted unless separately authorized in writing.
+
+The license notice is a project-drafted starting point, not a substitute for legal advice.
